@@ -1,0 +1,11 @@
+En esta práctica completarán la fase de del compilador IMP++, transformando el árbol de sintaxis abstracta (ASA) validado en un programa equivalente en C.
+Implementarán las reglas de traducción pendientes e integrarán las fases de análisis léxico, sintáctico y semántico con la generación de código y su compilación mediante GCC, para obtener un programa ejecutable.
+practica04.pdf: instrucciones de la práctica.
+practica04_materiales.zip: código base, reglas de traducción, ejemplos y pruebas.
+Esta práctica es acumulativa y requiere integrar el trabajo realizado en la Práctica 3.
+Subir un archivo ZIP con el proyecto completo, siguiendo las indicaciones del documento. Verifiquen que todas las pruebas pasen correctamente y que el compilador genere un ejecutable funcional.
+
+
+
+AQUI TODAVIA NO EMPIEZO A RESOLVER LA 4.
+G
